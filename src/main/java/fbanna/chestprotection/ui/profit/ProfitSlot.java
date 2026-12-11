@@ -8,7 +8,7 @@ import org.jspecify.annotations.NonNull;
 
 public class ProfitSlot extends Slot {
     public ProfitSlot(Container container, int slot) {
-        super(container, slot, 0, 0);
+        super(container, slot, 0, 0, Section.CONTAINER);
     }
 
     // This needs to exist for some reason :)

@@ -114,7 +114,7 @@ public class SellUI extends SimpleGui {
         for (int y = 0; y < 3; y++){ // 0,1,2
 
             for (int x = 0; x < 7; x++) { //0,1,2,3,4,5,6
-                this.setSlot(x + y*9, new Slot(this.container, i, x,y));
+                this.setSlot(x + y*9, new Slot(this.container, i, x,y, Slot.Section.CONTAINER));
                 i++;
             }
         }

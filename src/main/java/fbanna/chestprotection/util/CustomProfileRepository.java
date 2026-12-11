@@ -23,7 +23,10 @@ public class CustomProfileRepository extends MinecraftServicesProfileRepository 
     public CustomProfileRepository(Proxy proxy) {
 
 
-        MinecraftServicesDiscoveryService environment = MinecraftServicesDiscoveryService.create(Proxy.NO_PROXY);
+
+
+        MinecraftServicesDiscoveryService environment = MinecraftServicesDiscoveryService.create(Proxy.NO_PROXY, "21.4");
+
 
         super(proxy, environment);
 

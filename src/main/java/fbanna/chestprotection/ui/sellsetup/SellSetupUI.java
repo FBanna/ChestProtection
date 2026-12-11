@@ -50,8 +50,8 @@ public class SellSetupUI extends SimpleGui {
         this.container = new SellSetupInventory(this);
         this.isCountMenu = false;
 
-        this.setSlot(18, new Slot(this.container, 0,0,0));
-        this.setSlot(26, new Slot(this.container, 1,0,0));
+        this.setSlot(18, new Slot(this.container, 0,0, 0, Slot.Section.CONTAINER));
+        this.setSlot(26, new Slot(this.container, 1,0,0, Slot.Section.CONTAINER));
 
 
         super.setTitle(Component.literal("Setup Shop"));
